@@ -1,0 +1,17 @@
+﻿.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pyc
+train/
+test/
+train_sintetico/
+*.jpg
+*.jpeg
+*.png
+*.keras
+*.h5
+metadatos.csv
+metadatos_sinteticos.csv
+generar_sinteticos.py
